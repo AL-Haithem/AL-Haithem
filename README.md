@@ -2,7 +2,7 @@
 
 ![AL-Haithem — Full-stack developer](./assets/profile-banner.svg)
 
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:haithempg65@gmail.com)
+[Email me](mailto:haithempg65@gmail.com) · [Write in Gmail](https://mail.google.com/mail/?view=cm&fs=1&to=haithempg65%40gmail.com)
 
 </div>
 
@@ -30,21 +30,10 @@ I enjoy combining backend engineering, modern web interfaces, and real-time 3D e
 
 ![Git](https://img.shields.io/badge/Git-F05033?style=flat-square&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2671E5?style=flat-square&logo=githubactions&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-0DB7ED?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
 
-## GitHub activity
-
-<div align="center">
-
-<img height="165" alt="GitHub statistics" src="https://github-readme-stats.shion.dev/api?username=AL-Haithem&amp;theme=github_dark&amp;hide_border=true&amp;include_all_commits=true&amp;count_private=true" />
-<img height="165" alt="GitHub contribution streak" src="https://streak-stats.demolab.com/?user=AL-Haithem&amp;theme=github-dark-blue&amp;hide_border=true" />
-
-</div>
-
 ---
 
-<div align="center">
+## Contact
 
-Open to connecting about backend, interactive web, and game development projects.
+Email: [haithempg65@gmail.com](mailto:haithempg65@gmail.com)
 
-[Get in touch](mailto:haithempg65@gmail.com)
-
-</div>
+[Open Gmail to write a message](https://mail.google.com/mail/?view=cm&fs=1&to=haithempg65%40gmail.com)
