@@ -1,8 +1,8 @@
 <div align="center">
 
-![AL-Haithem — Full-stack developer](./assets/profile-banner.svg)
+![AL-Haithem — Full-stack developer](./image.png)
 
-[Email me](mailto:haithempg65@gmail.com) · [Write in Gmail](https://mail.google.com/mail/?view=cm&fs=1&to=haithempg65%40gmail.com)
+[Email me](mailto:haithempg65@gmail.com) · <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=haithempg65%40gmail.com" target="_blank" rel="noopener noreferrer">Write in Gmail</a>
 
 </div>
 
@@ -36,4 +36,4 @@ I enjoy combining backend engineering, modern web interfaces, and real-time 3D e
 
 Email: [haithempg65@gmail.com](mailto:haithempg65@gmail.com)
 
-[Open Gmail to write a message](https://mail.google.com/mail/?view=cm&fs=1&to=haithempg65%40gmail.com)
+<a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=haithempg65%40gmail.com" target="_blank" rel="noopener noreferrer">Open Gmail to write a message</a>
