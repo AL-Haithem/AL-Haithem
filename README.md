@@ -10,6 +10,8 @@
 
 I'm a full-stack developer with a background in game development. I build backend services and interactive web applications.
 
++7 years experience
+
 I enjoy combining backend engineering, modern web interfaces, and real-time 3D experiences.
 
 ## What I work with
